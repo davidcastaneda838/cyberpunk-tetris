@@ -1,4 +1,4 @@
-# 🕹️ Neon Tetris — Classic Retro Tetris, Cyberpunk Edition
+# 🕹️ Cyberpunk Tetris — a classic reborn in neon
 
 A faithful recreation of the classic retro Tetris experience, wrapped in a full
 synthwave / cyberpunk aesthetic — neon glow blocks, a CRT scanline overlay,

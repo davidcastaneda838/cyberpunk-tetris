@@ -293,9 +293,9 @@ kbd {
 .logo-kicker {
   font-family: "Orbitron", monospace;
   font-weight: 700;
-  font-size: 15px;
-  letter-spacing: .9em;
-  text-indent: .9em;
+  font-size: 14px;
+  letter-spacing: .55em;
+  text-indent: .55em;
   color: var(--pink);
   text-shadow: 0 0 12px var(--pink);
 }

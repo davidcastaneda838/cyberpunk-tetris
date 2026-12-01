@@ -1,5 +1,5 @@
 /* ============================================================
-   NEON TETRIS — audio.js
+   CYBERPUNK TETRIS — audio.js
    Procedural sound engine: every SFX and the synthwave rendition
    of "Korobeiniki" (public-domain folk melody) are synthesized
    in real time with the Web Audio API. No audio files.

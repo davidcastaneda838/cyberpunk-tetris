@@ -1,5 +1,5 @@
 /* ============================================================
-   NEON TETRIS — game.js
+   CYBERPUNK TETRIS — game.js
    Core game logic, rendering and input.
    ============================================================ */
 (() => {
