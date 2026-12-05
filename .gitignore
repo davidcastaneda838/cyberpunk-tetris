@@ -1,0 +1,14 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Logs & temp
+*.log
+tmp/
+temp/
+
+# Dependencies (in case tooling is ever added)
+node_modules/
